@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <title>Game_review_App</title>
+</head>
+<body class="page">
+  <header class="header">
+      <h1 class="title">Обзор пройденных игр</h1>
+      <button class="button add_article-button"><b>Добавить игру</b></button>
+  </header>
+
+  <main class="page__main">
+
+    <div class="container">
+
+      <section class="games">
+      
+        <h2 class="games__title">Список игр</h2>
+      
+        <ul class="games__list">
+
+          <li class="games__item">
+            <article class="game">
+
+              <h3 class="game__title">Wolfenstein: The new order</h3>
+              
+              <img 
+                class="game__cover"
+                src="https://www.stratege.ru/forums/images/itgr_images/small_image/c1b4d063248d40f7857338862855f2cd.png" 
+                alt="Изображение обложки игры" 
+              >
+
+              <!-- <ul class="game__meta">
+                <li class="game__genre">FPS</li>
+                <li class="game__year">2014</li>
+                <li class="game__platform">Xbox One</li>
+                <li class="game__status">Завершена</li>
+                <li class="game__time">8 часов</li>
+              </ul> -->
+
+              <p class="game__description">
+                Сюжетный шутер от первого лица в сеттинге альтернативных 1960-х, где нацисты победили во Второй мировой войне. Главный герой, Би-Джей Бласковиц, приходит в себя после комы и возглавляет сопротивление, чтобы разрушить тоталитарный режим, используя безумные технологии против врагов. Игра совмещает динамичные перестрелки с элементами стелса и глубоким сюжетом
+              </p>
+
+              <button type="button" class="button game__button">Подробнее...</button>
+
+            </article>
+          </li>
+
+          <li class="games__item">
+            <article class="game">
+
+              <h3 class="game__title">Doom: The Dark Ages</h3>
+              
+              <img 
+                class="game__cover"
+                src="https://cdn.mos.cms.futurecdn.net/xVUrymEuJ6UMMhwsmM3k36-1200-80.jpg" 
+                alt="Изображение обложки игры" 
+              >
+
+              <!-- <ul class="game__meta">
+                <li class="game__genre">FPS</li>
+                <li class="game__year">2014</li>
+                <li class="game__platform">Xbox One</li>
+                <li class="game__status">Завершена</li>
+                <li class="game__time">8 часов</li>
+              </ul> -->
+
+              <p class="game__description">
+                Это шутер от первого лица 2025 года, служащий приквелом к DOOM (2016) и DOOM Eternal, повествующий о становлении Палача Рока в техно-фэнтезийном Средневековье. Геймплей сохраняет жестокость, но делает бой более «свободным» и менее «шахматным» по сравнению с Eternal, внедряя щит-пилу и уникальное оружие.
+              </p>
+
+              <button type="button" class="button game__button">Подробнее...</button>
+
+            </article>
+          </li>
+
+          <li class="games__item">
+            <article class="game">
+
+              <h3 class="game__title">Forza Horizon 6</h3>
+              
+              <img 
+                class="game__cover"
+                src="https://avatars.mds.yandex.net/i?id=867ec17883ca0e0ff1bcdee96854460d658cff43-5538185-images-thumbs&n=13" 
+                alt="Изображение обложки игры" 
+              >
+
+              <!-- <ul class="game__meta">
+                <li class="game__genre">FPS</li>
+                <li class="game__year">2014</li>
+                <li class="game__platform">Xbox One</li>
+                <li class="game__status">Завершена</li>
+                <li class="game__time">8 часов</li>
+              </ul> -->
+
+              <p class="game__description">
+                Аркадная гонка в открытом мире от Playground Games, релиз которой запланирован на 19 мая 2026 года для Windows, Xbox Series X/S и PS5. Действие игры разворачивается в Японии, охватывая локации от неоновых улиц Токио до заснеженных Японских Альп, с акцентом на культуру тюнинга и смену сезонов.
+              </p>
+
+              <button type="button" class="button game__button">Подробнее...</button>
+
+            </article>
+          </li>
+
+        </ul>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    
+    <div class="container">
+
+    <p class="footer__text">© 2026 Game Review App. Все права защищены.</p>
+
+    </div>
+    
+
+  </footer>
+
+  <div class="modal">
+    <div class="modal__overlay">
+      <div class="modal__content">
+        <button class="modal__close" type="button">×</button>
+        <h2 class="modal__title">Информация о пройденной игре</h2>
+        <form action="#" class="modal__form" novalidate>
+          <div class="modal__fields">
+            <label class="modal__label">
+              <div class="modal__label-info">
+                <span class="modal__label-text">
+                  Название игры:
+                </span>
+                <input required class="modal__input modal__input-name" name="game-name" type="text" autocomplete="off" placeholder="Введите название игры">
+              </div>
+              <span class="input__error input__error_hidden">Введите название игры</span>
+            </label>
+            <label class="modal__label">
+              <div class="modal__label-info">
+                <span class="modal__label-text">
+                  Год релиза:
+                </span>
+              <input required class="modal__input modal__input-year" name="game-year" type="number" step="1" min="1950" max="2026" placeholder="Укажите год релиза игры">
+              </div>
+              <span class="input__error input__error_hidden">Выберите год оригинального релиза игры в промежутке 1950 и 2026</span>
+            </label>
+            <label class="modal__label">
+              <div class="modal__label-info">
+                <span class="modal__label-text">
+                  Жанр:
+                </span>
+                <select required name="game-genre" class="modal__input modal__select-genre">
+                  <option value="FPS">FPS</option>
+                  <option value="RTS">Strategy</option>
+                  <option value="Action">Action</option>
+                  <option value="TBS">Пошаговая Стратегия</option>
+                </select>
+              </div>
+              <span class="input__error input__error_hidden">Выбырите жанр</span>
+            </label>
+            <label class="modal__label">
+              <div class="modal__label-info">
+                <span class="modal__label-text">
+                  Платформа:
+                </span>
+                <select required name="game-platform" class="modal__input modal__select-platform">
+                  <option value="pc">ПК</option>
+                  <option value="xbox-one">Xbox One</option>
+                  <option value="rg-slide">Anbernic RG Slide</option>
+                  <option value="psp">PSP</option>
+                  <option value="iphone">iPhone</option>
+                  <option value="deck">Steam Deck</option>
+                </select> 
+              </div>
+              <span class="input__error input__error_hidden">Выберите платформу, на которой прошли игру</span>
+            </label>
+            <label class="modal__label">
+              <div class="modal__label-info">
+                <span class="modal__label-text">
+                  Краткое описание:
+                </span>
+                <textarea required class="modal__input modal__input-description" name="game-description" maxlength="350" autocomplete="off" placeholder="Краткое описание..."></textarea>
+              </div>
+              <span class="input__error input__error_hidden">Введите краткое описание игры до 350 символов</span>
+            </label>
+          </div>
+          <button class="button modal__submit" type="submit">Добавить</button>
+        </form>
+      </div>
+    </div>    
+  </div>
+
+</body>
+</html>
